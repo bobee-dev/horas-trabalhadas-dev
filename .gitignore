@@ -1,0 +1,4 @@
+*.xlsx
+!dist/*.html
+.claude/
+memory/
